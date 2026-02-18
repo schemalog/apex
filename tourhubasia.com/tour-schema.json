@@ -1,0 +1,1197 @@
+[
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "TourHubAsia",
+        "url": "https://tourhubasia.com/",
+        "sameAs": [
+            "https://www.tripadvisor.com/Attraction_Review-g293917-d17394385-Reviews-Tourhubasia-Chiang_Mai.html"
+        ],
+        "review": {
+            "@type": "Review",
+            "reviewBody": "Customers give our tours an average rating of 4.6/5.",
+            "author": {
+                "@type": "Organization",
+                "name": "Customers"
+            },
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": "4.6",
+                "bestRating": "5",
+                "worstRating": "1"
+            }
+        }
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Discover Doi Inthanon: Thailand’s Highest Peak",
+        "canonical": "https://tourhubasia.com/adventure/doi-inthanon-national-park/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2019/07/doi-inthanon03.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "1500",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/doi-inthanon-national-park/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            },
+            {
+                "@type": "Offer",
+                "price": "44",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.tripadvisor.com/AttractionProductReview-g293917-d17419596-Doi_Inthanon_Day_Trip_Twin_Pagodas_Soft_Hiking_Coffee_Plantation-Chiang_Mai.html",
+                "OnlineStore": "TripAdvisor"
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Wachiratharn Waterfall"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Nature Trails"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Coffee Plantation Shop"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "King and Queen Pagodas"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.6,
+            "reviewCount": 12
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Lars V",
+                "reviewRating": 5,
+                "date": "September 18, 2025",
+                "title": "Educational and enjoyable!",
+                "notes": "Wonderful day out! A moderate hike through gorgeous terrain featuring streams and terraced farms. Guide Noi shared fascinating details about local farming communities. We concluded with a traditional tea ceremony! Excellent experience"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Bradley Chen",
+                "reviewRating": 5,
+                "date": "May 15, 2025",
+                "from": "Melbourne, Australia",
+                "title": "Refreshing mountain escape",
+                "notes": "Fantastic excursion! The trail through the misty forests and visiting the hill tribe communities was unforgettable. Our guide Kai was exceptional!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "thailandexplorer42",
+                "reviewRating": 5,
+                "date": "February 8, 2025",
+                "from": "Madison, WI",
+                "title": "Unforgettable adventure!",
+                "notes": "Completely loved this experience! Spending a day exploring Doi Suthep was absolutely rewarding – the temple's grandeur and mountain views were stunning. The tour company exceeded expectations with seamless coordination and cheerful guides. We're thrilled we selected this particular excursion."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "travelenthusiast77",
+                "reviewRating": 5,
+                "date": "December 12, 2024",
+                "from": "Manchester, UK",
+                "title": "Absolutely recommended",
+                "notes": "Itinerary perfectly structured. Every destination was worthwhile. The remote Lisu village experience was astonishing. Lunch buffet exceeded expectations, far superior to typical tour meals. Guide was incredibly knowledgeable. Overall excellent trip"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Thompson221",
+                "reviewRating": 5,
+                "date": "December 5, 2024",
+                "from": "Denver, CO",
+                "title": "Must-Do Experience!!!",
+                "notes": "An incredible journey. The National Park is truly spectacular. The Royal Stupas are magnificent structures with exquisite botanical displays. A thoughtful tribute to Thailand's royalty. Packed with engaging activities and breathtaking landscapes that rejuvenate the spirit. We enjoyed every moment. The schedule flowed smoothly and our guide was both personable and entertaining. Pro tip: pack warm layers for the summit – temperatures drop noticeably."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Sophia Marie L",
+                "reviewRating": 4,
+                "date": "March 22, 2024",
+                "title": "Decent tour overall",
+                "notes": "Efficiently organized rainforest excursion. Weather was less than ideal but the tour proceeded. A bit misleading that the tea plantation visit only involved tasting without seeing the actual tea fields. Would have appreciated more educational content about the temples, ecosystem, and local agriculture."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Michael R",
+                "reviewRating": 3,
+                "date": "February 14, 2024",
+                "title": "Stunning views, detached guide.",
+                "notes": "The scenery alone deserves five stars! The vistas were magnificent and the nature walk was invigorating. Total duration was about 10 hours – definitely a full commitment. Our guide Lin, however, was underwhelming. She provided minimal commentary throughout the day. During our lunch break, she was absent when we needed assistance, resulting in missing dessert items and insufficient portions for our group. On the return journey, she announced her duties were complete and spent the remainder conversing with the driver while ignoring passengers. This tour was the least memorable of our five Thailand excursions."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "chiangmaifan88",
+                "reviewRating": 5,
+                "date": "December 18, 2023",
+                "from": "Springfield, IL",
+                "title": "A Truly Memorable Day!!",
+                "notes": "A remarkable journey. Excellent exploration of Doi Suthep National Park. Essential visit when in Chiang Mai. Our guide was superb with extensive knowledge of all locations. Highly recommend to travelers in Northern Thailand"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Sam529tr",
+                "reviewRating": 5,
+                "date": "December 3, 2023",
+                "from": "Portland, OR",
+                "title": "Full Day of Exploration",
+                "notes": "The temple complex, local market, and canyon viewpoint were incredible, plus the nature walk was enjoyable. Had a wonderful time! The team was exceptionally welcoming. Definitely recommend."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Clara W",
+                "reviewRating": 3,
+                "date": "November 28, 2023",
+                "title": "For limited time, choose other options first",
+                "notes": "The forest walk was pleasant. However, the price didn't match the value received. The market visit felt rushed and the hiking portion was too brief for experienced trekkers."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "explorer_zen",
+                "reviewRating": 5,
+                "date": "November 5, 2022",
+                "title": "Engaging and varied tour",
+                "notes": "Exceptionally welcoming guide! The itinerary was excellent with good pacing. We particularly enjoyed the orchid farms and the weaving village. Learned about traditional textile production methods."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "travelbug420",
+                "reviewRating": 5,
+                "date": "September 12, 2022",
+                "title": "Excellent",
+                "notes": "Lin was a fantastic guide! Very enjoyable tour, would definitely recommend!"
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Chiang Rai Temples Tour: 3 Temples and Plantation",
+        "canonical": "https://tourhubasia.com/adventure/chiang-rai-temples-tour-3-temples-plantation/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2024/01/private-white-temple01.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "3900",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/chiang-rai-temples-tour-3-temples-plantation/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            },
+            {
+                "@type": "Offer",
+                "price": "55.19",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.tripadvisor.com/AttractionProductReview-g293917-d17744998-Best_Places_in_Chiang_Rai_White_Blue_Big_Buddha_Tea_Plantation-Chiang_Mai.html",
+                "OnlineStore": "TripAdvisor"
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "White Temple"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Blue Temple"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Big Buddha Temple"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Wat Huay Pla Kang"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Singha Tea Plantation"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.3,
+            "reviewCount": 14
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Anita S",
+                "reviewRating": 5,
+                "date": "November 22, 2025",
+                "title": "Great value",
+                "notes": "Pick up on time, comfortable van, good guide. Saw all three temples as promised. The tea plantation stop was nice for photos. Long day but expected. Good tour for the money."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Mike and Karen",
+                "reviewRating": 4,
+                "date": "July 18, 2025",
+                "from": "Seattle, WA",
+                "title": "Worth the drive",
+                "notes": "The drive is long (about 3 hours each way) but the temples are truly unique and beautiful. Our guide Som was cheerful and helpful. Lunch was better than expected. Only complaint is we felt rushed at the Blue Temple - needed more time there."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Lena K.",
+                "reviewRating": 5,
+                "date": "May 9, 2025",
+                "from": "Stockholm, Sweden",
+                "title": "Perfect day!",
+                "notes": "Everything was perfect from start to finish. Our guide Bird was amazing - knowledgeable and funny. The temples are even more beautiful in person. The van was comfortable and driver very safe. Lunch delicious. Highly recommend this tour!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Thomas L",
+                "reviewRating": 4,
+                "date": "April 12, 2025",
+                "title": "Good but crowded",
+                "notes": "The temples are spectacular, especially the White Temple with all its detailed artwork. Unfortunately very crowded which made it hard to fully appreciate. Guide did his best but you could tell he was tired. Long day but worth it for the sights."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Sarah J.",
+                "reviewRating": 5,
+                "date": "December 8, 2024",
+                "from": "Brisbane, Australia",
+                "title": "Fantastic day trip",
+                "notes": "Really enjoyed the temples, especially the White Temple. Our guide Nok was very informative and friendly. Long drive but broken up with stops. Would recommend!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "wanderlust65",
+                "reviewRating": 4,
+                "date": "November 20, 2024",
+                "title": "Beautiful but tiring",
+                "notes": "The Blue Temple is stunning, photos don't do it justice. Very long day though - left at 7am back at 8pm. Guide was okay but not very talkative. Lunch was decent"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "travelcouple_mx",
+                "reviewRating": 5,
+                "date": "September 14, 2024",
+                "from": "Mexico City, Mexico",
+                "title": "Excelente tour!",
+                "notes": "Todo estuvo muy bien organizado. Los templos son increíbles, especialmente el Templo Blanco. Nuestra guía Pim muy amable y explicó todo bien. El conductor manejó con cuidado. Almuerzo bueno. ¡Recomendamos!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "James R",
+                "reviewRating": 3,
+                "date": "August 5, 2024",
+                "from": "London, UK",
+                "title": "Mixed feelings",
+                "notes": "Temples are beautiful no question. But the tour felt rushed at each location. The stop at the long neck village felt awkward and touristy. Guide was nice but limited English. Lunch was average. For the price it was okay but not amazing."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "solo_traveler_23",
+                "reviewRating": 5,
+                "date": "March 28, 2024",
+                "title": "Great for solo travelers",
+                "notes": "As a solo traveler I felt very comfortable. The guide made sure everyone was included. Met nice people on the tour. Temples are breathtaking. The long drive was fine with breaks. Good experience overall"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Pauline D",
+                "reviewRating": 3,
+                "date": "February 15, 2024",
+                "from": "Montreal, Canada",
+                "title": "Okay experience",
+                "notes": "The temples are beautiful that's true. But the tour organization could be better. We wasted a lot of time in the morning picking up other people from different hotels. The guide's English was not very good so we missed a lot of information. Lunch was mediocre. The temples themselves saved the tour."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Robert C",
+                "reviewRating": 5,
+                "date": "January 30, 2024",
+                "from": "Singapore",
+                "title": "Well organized tour",
+                "notes": "Everything ran smoothly. Pickup on time, comfortable transportation, knowledgeable guide. The White Temple is a masterpiece. The Blue Temple very peaceful. Good pacing with adequate time at each stop. Lunch was tasty. Would book with them again."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Claire M",
+                "reviewRating": 2,
+                "date": "December 10, 2023",
+                "title": "Disappointed with guide",
+                "notes": "The temples are beautiful yes, but our guide was not good. She barely spoke to us the whole trip. At each temple she just said 'be back here in 45 minutes' and that's it. No explanations, no history. The driver was nice at least. But for the price I expected more guidance"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "The Andersons",
+                "reviewRating": 5,
+                "date": "November 18, 2022",
+                "from": "Auckland, New Zealand",
+                "title": "Family trip success",
+                "notes": "We traveled with two teenagers and they actually enjoyed it! The temples are unique and interesting. Our guide Noi was fantastic with the kids, answering their questions. The long drive was a chance to see countryside. Lunch had options everyone liked. Good family day out"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Maria Gonzalez",
+                "reviewRating": 4,
+                "date": "October 5, 2022",
+                "from": "Barcelona, Spain",
+                "title": "Buen tour pero largo día",
+                "notes": "Los templos son impresionantes, especialmente el Templo Blanco. El guía bastante bien pero a veces difícil entender su inglés. El viaje es muy largo (casi 4 horas cada trayecto) pero con paradas. La comida aceptable. En general buen tour pero estar preparado para un día muy largo."
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Ethical Elephant Care, Sticky Waterfall, and Rafting Tour in Chiang Mai",
+        "canonical": "https://tourhubasia.com/adventure/elephants-rafting-sticky-waterfall-chiang-mai/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2023/12/elephants-rafting-sticky-waterfall01.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "2100",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/elephants-rafting-sticky-waterfall-chiang-mai/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            },
+            {
+                "@type": "Offer",
+                "price": "95",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.tripadvisor.com/AttractionProductReview-g293917-d27124273-One_Day_Sticky_Waterfall_White_Water_Rafting_Elephants_Sanctuary-Chiang_Mai.html",
+                "OnlineStore": "TripAdvisor"
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Elephant Interaction"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Whitewater Rafting"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Sticky Waterfall Exploration"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.5,
+            "reviewCount": 11
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "The Johnson Family",
+                "reviewRating": 5,
+                "date": "August 22, 2025",
+                "from": "Portland, OR",
+                "title": "Best day in Thailand!",
+                "notes": "Amazing experience from start to finish. The elephants were so gentle and beautiful. Our kids (8 and 10) loved feeding them. The sticky waterfall is so fun - you really can climb it! Guides were excellent. Highly recommend!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "FamilyofFourTravel",
+                "reviewRating": 5,
+                "date": "March 12, 2025",
+                "from": "Toronto, Canada",
+                "title": "Kids loved it!",
+                "notes": "Our children (6 and 9) had the best day. The elephants were gentle and the staff made sure everyone felt safe. The sticky waterfall was amazing! Climbing up a waterfall is so fun! Lunch was tasty. Great family activity"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Sarah M",
+                "reviewRating": 5,
+                "date": "February 28, 2025",
+                "title": "Memorable experience",
+                "notes": "The elephants were beautiful and well cared for. The sticky waterfall is something you have to experience to believe - you really can walk up it! Rafting was relaxing. Our guide Pong was very knowledgeable. Excellent day trip."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "williejames",
+                "reviewRating": 5,
+                "date": "January 20, 2025",
+                "title": "Worth every baht",
+                "notes": "Great tour for the price. Elephants were amazing to see up close. The sticky waterfall is so unique - never seen anything like it. Rafting was fun. Guides were friendly. Good mix of activities."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Emma and David",
+                "reviewRating": 5,
+                "date": "December 10, 2024",
+                "from": "London, UK",
+                "title": "Fantastic!",
+                "notes": "One of the best tours we did in Thailand. The elephants were wonderful - you can tell they are treated well. The sticky waterfall is incredible - you actually climb up the waterfall! Rafting was scenic. Guides excellent"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Mike T",
+                "reviewRating": 5,
+                "date": "November 5, 2024",
+                "title": "Great combination",
+                "notes": "Loved the variety: elephants, rafting, and the sticky waterfall all in one day. The elephants were gentle and the sanctuary felt ethical. The sticky waterfall is so much fun! Guides were helpful. Good organization"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "solo_one",
+                "reviewRating": 5,
+                "date": "October 18, 2024",
+                "title": "Perfect solo trip",
+                "notes": "As a solo traveler I felt very welcome. The elephants were amazing to experience up close. The sticky waterfall is unique and fun. Rafting was peaceful. Met nice people. Guide took photos for everyone. Great day!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "adventure_seekers",
+                "reviewRating": 5,
+                "date": "July 30, 2023",
+                "title": "Incredible experience",
+                "notes": "The elephant sanctuary was wonderful. You can tell the animals are well cared for. The sticky waterfall is unique and so much fun. Rafting was relaxing and scenic. Our guide Tom was fantastic. Great value for money!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "travel_buddies96",
+                "reviewRating": 5,
+                "date": "May 8, 2023",
+                "title": "So much fun!",
+                "notes": "The elephants were so cool! We got to feed them and take photos. The sticky waterfall is crazy - you can actually climb up the waterfall! Rafting was peaceful. Great day out with friends."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Lisa and Mark",
+                "reviewRating": 5,
+                "date": "June 15, 2022",
+                "from": "Sydney, Australia",
+                "title": "Perfect day trip",
+                "notes": "Everything was well organized. The elephants were amazing to see up close. The sticky waterfall is exactly as described - you can walk up it! Lunch was good. Guides friendly and helpful. Would do it again!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Klaus R.",
+                "reviewRating": 5,
+                "date": "April 18, 2022",
+                "from": "Berlin, Germany",
+                "title": "Excellent tour",
+                "notes": "Very good organization. The elephant sanctuary is ethical and the animals seem happy. The sticky waterfall is a unique experience. My phone got wet and pocket dialed someone, but it survived. Rafting was enjoyable. Guide spoke good English. Transportation comfortable. Highly recommended!"
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Exploring the Heritage of Doi Suthep, Chiang Mai",
+        "canonical": "https://tourhubasia.com/adventure/doi-suthep-and-u-mong-temple/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2019/10/doi-suthep-day01.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "2100",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/doi-suthep-and-u-mong-temple/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            },
+            {
+                "@type": "Offer",
+                "price": "27",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.tripadvisor.com/AttractionProductReview-g293917-d17825249-Half_Day_Chiang_Mai_Landmarks_Tour_Doi_Suthep_Hmong_village-Chiang_Mai.html",
+                "OnlineStore": "TripAdvisor"
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "U-Mong Temple"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Wat Phra That"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.5,
+            "reviewCount": 4
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "mountain_trekker23",
+                "reviewRating": 4,
+                "date": "November 8, 2024",
+                "from": "Geneva, Switzerland",
+                "title": "Good views, winding road",
+                "notes": "The temple at the summit has spectacular views over Chiang Mai. The mountain road is extremely curvy with constant turns - prepare for motion sickness if prone. The Hmong village visit felt brief and commercial. Guide was pleasant but not very detailed. Worth it for the scenery."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Carlos",
+                "reviewRating": 5,
+                "date": "August 14, 2024",
+                "title": "Kids loved it",
+                "notes": "Our children enjoyed the adventure up the mountain. Yes the road is very windy but our driver was skilled. The temple is beautiful with amazing views. The village stop was interesting but short. Our guide Mr. Moo was great with the kids. Good half day activity"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Sarah J.",
+                "reviewRating": 4,
+                "date": "May 22, 2023",
+                "from": "Vancouver, Canada",
+                "title": "Beautiful but touristy",
+                "notes": "Doi Suthep temple is stunning, especially the gold chedi.  The mountain drive is not for those with weak stomachs - countless sharp turns. The Hmong village felt more like a market than cultural experience. Guide was okay"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Paul_and_Maria",
+                "reviewRating": 5,
+                "date": "March 30, 2023",
+                "from": "Rome, Italy",
+                "title": "Excellent morning tour",
+                "notes": "Perfect way to see Doi Suthep without spending all day. The temple is magnificent with panoramic views. The winding road is intense but our driver handled it well. The village was interesting. Our guide Mr. Moo was very informative. Good value for money."
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Explore Culinary Experiences in Chiang Mai",
+        "canonical": "https://tourhubasia.com/adventure/thai-cooking-class-chiang-mai/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2019/07/7_4-cook9.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "priceRange": "800-1200",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/thai-cooking-class-chiang-mai/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            },
+            {
+                "@type": "Offer",
+                "price": "27",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.tripadvisor.com/AttractionProductReview-g293917-d17525004-Half_day_Thai_Cooking_Class_from_scratch_by_an_Expert_Chef-Chiang_Mai.html",
+                "OnlineStore": "TripAdvisor"
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Buy food at market"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Stir-frying"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Cooking soup"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Prepare appetizer"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Prepare dessert"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 5,
+            "reviewCount": 4
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Foodie_999",
+                "reviewRating": 5,
+                "date": "November 14, 2025",
+                "from": "Austin, TX",
+                "title": "Amazing cooking class!",
+                "notes": "Best activity in Chiang Mai! We started at the local market which was really interesting. Chef Aoy was fantastic - patient and funny. Made pad thai, tom yum soup, and mango sticky rice. Everything tasted delicious! Would definitely recommend."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Mark_and_Susan",
+                "reviewRating": 5,
+                "date": "August 5, 2024",
+                "title": "Fantastic experience",
+                "notes": "We loved this cooking class! The market visit was great to see local ingredients. Chef Nok was wonderful - explained everything clearly. The food we cooked was so tasty, better than some restaurants! Good fun and we got recipe cards to take home. Highly recommend!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Cook",
+                "reviewRating": 5,
+                "date": "May 20, 2023",
+                "from": "London, UK",
+                "title": "Perfect for solo travelers",
+                "notes": "As a solo traveler I felt very welcome. Chef Pim was excellent teacher. Learned to make proper green curry and spring rolls. The market tour was interesting. Met nice people in the class. The food was delicious! Great value for money"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Jeanine175",
+                "reviewRating": 5,
+                "date": "January 26, 2020",
+                "title": "Cooking thai class",
+                "notes": "It was a really WONDERFULL experience. I recomend it for everybody. The teacher Natalie was fantastic and the class was very nice. If i come back to chiang mai, i will do it again. Thanks for EVERYTHING"
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Responsible Elephant Encounters and Sticky Waterfall Trekking Tour",
+        "canonical": "https://tourhubasia.com/adventure/elephants-sticky-waterfall-chiang-mai/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2024/08/elephants-sticky-waterfall01.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "1900",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/elephants-sticky-waterfall-chiang-mai/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            },
+            {
+                "@type": "Offer",
+                "price": "85",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.tripadvisor.com/AttractionProductReview-g293917-d28110431-Day_Tour_Small_Group_Elephant_Sanctuary_and_Fun_Sticky_Waterfall-Chiang_Mai.html",
+                "OnlineStore": "TripAdvisor"
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Elephant feeding and interaction"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Sticky Waterfall Exploration"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.8,
+            "reviewCount": 8
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "adventure_couple_nz",
+                "reviewRating": 5,
+                "date": "November 20, 2025",
+                "title": "Best day in Thailand!",
+                "notes": "The elephant sanctuary was amazing. The sticky waterfall is so much fun! Our guide Pong was knowledgeable and friendly. The van was comfortable. Good mix of animal interaction and adventure. Would do it again!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "sara l",
+                "reviewRating": 5,
+                "date": "October 3, 2025",
+                "title": "Highly recommended!!",
+                "notes": "We had a wonderful time during this trip. The first stop was an elephant rescue station about 20 minutes from our accommodation near the village center. Great value is placed on the health and well-being of the elephants and we also felt very comfortable with the guide and the staff. On site, there are clothes to put on so the elephants know you're not a danger, and delicious pad Thai for lunch. Be sure to put on shoes that can also get wet, as you go into the river with the elephants. 100% recommend! The second stop was about 1/2 hour away. The Sticky Waterfalls were also an absolute highlight of our Chiang Mai trip. It is best to take sock-like bathing shoes or go barefoot. Overall 1A organized and highly recommended!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Sarah and Jamie",
+                "reviewRating": 5,
+                "date": "September 5, 2025",
+                "title": "Perfect combination",
+                "notes": "Loved having both elephants and waterfall in one tour. The elephants were gentle and beautiful. The sticky waterfall is something you have to experience! Guide Bee was wonderful. Driver safe. Good organization"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Mike H",
+                "reviewRating": 5,
+                "date": "December 15, 2024",
+                "from": "Toronto, Canada",
+                "title": "Excellent ethical experience",
+                "notes": "Really impressed with how the elephants are treated. No riding, just feeding and bathing. The sticky waterfall is unique and fun. Guide was informative. Transportation good. Great value for money. Highly recommend!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "John42",
+                "reviewRating": 4,
+                "date": "August 22, 2024",
+                "from": "London, UK",
+                "title": "Excellent tour, minor improvements possible",
+                "notes": "The elephant sanctuary is truly ethical - animals appear healthy and happy. The young ones are fun. The sticky waterfall is fantastic. Guide was knowledgeable. Only reasons for 4 stars: lunch was basic, and the drive between locations felt long. Otherwise superb experience that I'd recommend to anyone."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "CoupleofTravelers",
+                "reviewRating": 5,
+                "date": "February 12, 2024",
+                "from": "Seattle, WA",
+                "title": "Perfect day adventure",
+                "notes": "The elephants were amazing and you can tell they're well treated. The sticky waterfall is so unique - climbing up was so much fun! Our guide was excellent. Good organization. Highly recommend this tour!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "GulliverTravels_316",
+                "reviewRating": 5,
+                "date": "December 8, 2023",
+                "from": "Sydney, Australia",
+                "title": "Kids still talking about it!",
+                "notes": "Our children (8 and 11) absolutely loved feeding the elephants. You can tell the animals are well cared for. The sticky waterfall is incredible - you can actually walk up it! Guide Tom was fantastic with the kids. Lunch was tasty. Long day but worth every minute"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "star_jen",
+                "reviewRating": 5,
+                "date": "July 30, 2023",
+                "title": "Worth every baht",
+                "notes": "Amazing day! The elephants were so cool to be close to. The sticky waterfall is crazy fun - you can climb up! Guide was great. Met nice people. Good value. Best tour I did in Chiang Mai!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "elephant lover",
+                "reviewRating": 5,
+                "date": "June 18, 2023",
+                "from": "Portland, OR",
+                "title": "Dream come true",
+                "notes": "Getting to interact with elephants responsibly was a dream. The sanctuary does great work. The sticky waterfall was a bonus surprise - so much fun! Guide was excellent. Driver safe. Perfect day!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Wilson",
+                "reviewRating": 5,
+                "date": "May 12, 2022",
+                "title": "Family highlight",
+                "notes": "Our whole family loved this tour. The elephants were gentle and the staff made sure everyone felt safe. The sticky waterfall was the highlight for the kids - climbing up a waterfall! Guide was patient with children. Good memories."
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Customised Tour of Chiang Rai From Chiang Mai With a Private Guide",
+        "canonical": "https://tourhubasia.com/adventure/chiang-rai-private-tour-3-temples/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2024/01/private-white-temple01.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "3900",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/chiang-rai-private-tour-3-temples/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            },
+            {
+                "@type": "Offer",
+                "price": "107",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.tripadvisor.com/AttractionProductReview-g293917-d28112526-Chiang_Rai_Temple_and_Tea_Plantation_Private_Tour_from_Chiang_Mai-Chiang_Mai.html",
+                "OnlineStore": "TripAdvisor"
+            }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.8,
+            "reviewCount": 5
+        },    
+            "reviews": [    
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "familyof4",
+                "reviewRating": 5,
+                "date": "August 22, 2025",
+                "from": "Melbourne, Australia",
+                "title": "Best way with kids",
+                "notes": "With two young children, private tour was the right choice. We could take breaks when needed, adjust pace. Kids got tired? We left earlier. They loved something? We stayed longer. Guide was patient and flexible. Worth the extra cost for family comfort. Blue Temple was kids' favorite."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Raphael",
+                "reviewRating": 5,
+                "date": "November 12, 2024",
+                "from": "San Diego, CA",
+                "title": "Perfect private tour",
+                "notes": "Having our own guide and van was worth every penny! We spent extra time at the White Temple taking photos without crowds. Our guide asked what we wanted to see and adjusted the schedule. No rushing, no waiting for others. Lunch at a local place our guide recommended was fantastic. Highly recommend private over group tour."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Gabriela",
+                "reviewRating": 4,
+                "date": "July 15, 2024",
+                "from": "Berlin, Germany",
+                "title": "Great flexibility",
+                "notes": "Private tour allowed me to skip the long neck village which I wasn't interested in, and spend more time at temples. Guide was knowledgeable and driver safe. Only 4 stars because the van, while comfortable, wasn't luxury as I expected for private tour price. But the freedom to customize was excellent."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Scarlett",
+                "reviewRating": 5,
+                "date": "October 8, 2023",
+                "title": "Photographer's dream",
+                "notes": "As photographers, we needed flexibility. Our private guide understood completely - we arrived at temples early to beat crowds, stayed longer for golden hour shots. We skipped the touristy village and spent more time at tea plantation. Driver was excellent on mountain roads"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Rosie",
+                "reviewRating": 5,
+                "date": "June 3, 2023",
+                "title": "Romantic day",
+                "notes": "For our anniversary, we wanted a special day. Private tour was perfect - we set our own pace, had quiet moments at temples, enjoyed a romantic lunch with view. Guide discreet when we wanted privacy, informative when we asked questions. Skipped crowded stops we didn't want. Perfect customized experience."
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Caring for Elephants Tour in Chiang Mai",
+        "canonical": "https://tourhubasia.com/adventure/elephant-care-chiang-mai/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2019/07/elephants-day01.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "1700",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/elephant-care-chiang-mai/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Feed Elephants"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Bathe Elephants"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 5,
+            "reviewCount": 4
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "ElephantHugger",
+                "reviewRating": 5,
+                "date": "October 14, 2025",
+                "title": "Dream come true",
+                "notes": "I've always wanted to interact with elephants ethically. This tour was perfect! Feeding them sugar cane, bathing them in the river - magical experience. The sanctuary does great work. Guide was wonderful. Exactly the right length. 5 stars!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Cheryl R",
+                "reviewRating": 5,
+                "date": "September 5, 2025",
+                "from": "Vancouver, Canada",
+                "title": "Perfect for all ages",
+                "notes": "We're in our 60s and this was just right. Not too strenuous, not too long. The elephants were gentle and beautiful. Feeding and bathing them was such a joy. Our guide was patient and informative. Perfect half-day tour. Highly recommend!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Taylor Family",
+                "reviewRating": 5,
+                "date": "November 28, 2024",
+                "from": "Austin, TX",
+                "title": "Perfect family activity!",
+                "notes": "Exactly what we wanted! Short, sweet, and amazing. Our kids (6 and 9) loved feeding the elephants and splashing in the river with them. Not too long for little ones, but unforgettable. The elephants are clearly loved and cared for. Perfect tour for families!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Tom O",
+                "reviewRating": 5,
+                "date": "August 20, 2023",
+                "from": "London, UK",
+                "title": "Best part of our trip",
+                "notes": "This elephant tour was the highlight of our Chiang Mai visit. The elephants are so well cared for. Feeding them was incredible, and bathing them in the river was so much fun! Perfect length; we still had time for other activities. Guide was fantastic. Absolutely perfect!"
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Embark on the Adventure of a Lifetime on Chiang Mai’s Trails!",
+        "canonical": "https://tourhubasia.com/adventure/1-day-trekking/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2019/09/one-day-trekking8.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "1900",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/1-day-trekking/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Trekking, uphill"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Karen hill tribe village"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "More trekking, downhill"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.7,
+            "reviewCount": 3
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "MountainLover",
+                "reviewRating": 5,
+                "date": "November 15, 2025",
+                "title": "Beautiful jungle trek",
+                "notes": "Great hike through the jungle with amazing views. Our guide Bo was very knowledgeable about plants and wildlife. The waterfall swim was refreshing. Lunch was good. Good moderate difficulty - not too hard but a real hike. Highly recommend for nature lovers."
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Adventure1111",
+                "reviewRating": 5,
+                "date": "October 8, 2024",
+                "title": "Perfect day hike",
+                "notes": "Loved this trek! Beautiful scenery, good workout. The hill tribe village visit was interesting. Guide was excellent - pointed out birds and plants. The swimming spot was perfect. Transportation comfortable. Would do again!"
+            },
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Pam K",
+                "reviewRating": 4,
+                "date": "January 22, 2024",
+                "from": "Seattle, WA",
+                "title": "Good trek, bit challenging",
+                "notes": "Enjoyed the hike and scenery. The trail was a bit steeper than expected - good workout! Guide was helpful. Village stop was nice. Only 4 stars because the lunch was just okay and the drive to trailhead was longer than mentioned. Still a good day out."
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Two-Day Trekking Adventure: Exhilarating Jungle Hiking Experiences in Chiang Mai",
+        "canonical": "https://tourhubasia.com/adventure/2-days-1-night-trekking/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2019/09/two-days-one-night-trekking10.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "3200",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/2-days-1-night-trekking/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Trekking"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "More trekking"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Karen hill tribe village"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Campfire"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Trekking"
+    	    },
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "More trekking"
+    	    }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Thrilling Ziplining in Northern Thailand: King Kong Smile",
+        "canonical": "https://tourhubasia.com/adventure/zipline-kingkong/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2019/09/last-minute-zipline.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "priceRange": "1800-2300",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/zipline-kingkong/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Ziplining"
+    	    }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.5,
+            "reviewCount": 2
+        },
+        "reviews": [
+            {
+                "@type": "Review",
+                "OnlineStore": "TourHubAsia",
+                "author": "Jeff",
+                "reviewRating": 5,
+                "date": "December 9, 2024",
+                "from": "Los Angeles, CA",
+                "title": "So much fun!",
+                "notes": "The King Kong Smile zipline was awesome! Long, fast lines with amazing jungle views. The safety team was professional and made us feel secure. The final line is huge! Good equipment. Fun for adults and teens. Highly recommend for thrill seekers!"
+            },
+            {
+            "@type": "Review",
+            "OnlineStore": "TourHubAsia",
+            "author": "Davina",
+            "reviewRating": 5,
+            "date": "November 12, 2023",
+            "from": "Sydney, Australia",
+            "title": "Kids loved it!",
+            "notes": "Our teenagers (14 and 16) had the best time! The ziplines are exciting but feel very safe with all the equipment and professional guides. The jungle views are amazing. Perfect activity for active families. The staff were fun and made it enjoyable for everyone. Would do it again!"
+            }
+        ]
+    },
+    {
+        "@type": "TouristTrip",
+        "name": "Discover the Enchantment of the Night Safari, Chiang Mai’s Nocturnal Zoo",
+        "canonical": "https://tourhubasia.com/adventure/chiang-mai-night-safari/",
+        "image": "https://tourhubasia.com/wp-content/uploads/sites/2/2018/05/lions01.jpg",
+        "offers": [
+            {
+                "@type": "Offer",
+                "priceRange": "500-1100",
+                "priceCurrency": "THB",
+                "availability": "https://schema.org/InStock",
+                "url": "https://tourhubasia.com/adventure/chiang-mai-night-safari/",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "TourHubAsia"
+                }
+            }
+        ],
+  	    "itinerary": [
+    	    {
+      	    "@type": "TouristAttraction",
+      	    "name": "Night Safari"
+    	    }
+        ]
+    }
+]
